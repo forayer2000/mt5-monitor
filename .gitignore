@@ -1,0 +1,36 @@
+# Runtime data (may contain account and trading information)
+data_cache.json
+macro_events_cache.json
+settings.json
+logs/
+*.log
+
+# Local MetaTrader and credential material
+terminal*/
+*.ini
+*.dat
+*.key
+*.pem
+*.pfx
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+
+# Packaging and releases
+build/
+dist/
+release/
+*.exe
+*.zip
+
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
